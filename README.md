@@ -1,6 +1,6 @@
 <!-- Animated Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,100:1E293B&text=Raghu%20Vikas%20Reddy%20Yadavalli&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descAlignY=58&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A,1E3A8A&height=200&section=header&text=Raghu%20Vikas%20Reddy%20Yadavalli&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cloud%20%E2%80%A2%20DevOps%20Engineer&descAlignY=55&descSize=18"/>
 </p>
 
 <h1 align="center">Hi there! I'm Raghu</h1>
@@ -62,25 +62,19 @@ Building secure cloud infrastructure, Kubernetes platforms and modern CI/CD pipe
 
 ## Kubernetes on Amazon EKS using AWS Fargate
 
-Deploying workloads on serverless Kubernetes infrastructure.
+![Deploying workloads on serverless Kubernetes infrastructure.](https://github.com/vikasreddy98/2048-on-amazon-eks)
 
 ---
 
 ## AWS Cloud Cost Optimization
 
-Serverless automation for identifying stale EBS snapshots.
+![Serverless automation for identifying stale EBS snapshots.](https://github.com/vikasreddy98/AWS-Cloud-Cost-Optimization)
 
 ---
 
 ## Containerized MERN Stack
 
-Three-tier MERN deployment using Docker Compose.
-
----
-
-## Secure Static Website on AWS
-
-Amazon S3 + CloudFront + Origin Access Control.
+![Three-tier MERN deployment using Docker Compose.](https://github.com/vikasreddy98/containerizing-deploying-MERN-app)
 
 ---
 
