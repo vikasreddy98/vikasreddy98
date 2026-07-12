@@ -92,7 +92,6 @@ Post Graduate Program in Cloud Computing (Top 3 Performer)
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vikasreddy98&show_icons=true&theme=github_dark&hide_border=true"/>
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=vikasreddy98&theme=github-dark&hide_border=true"/>
 
