@@ -24,17 +24,6 @@ Building secure cloud infrastructure, Kubernetes platforms and modern CI/CD pipe
 
 ---
 
-# About Me
-
-- Cloud & DevOps Engineer focused on AWS
-- Passionate about Infrastructure as Code, Kubernetes and Automation
-- Building production-style cloud projects
-- Learning by building and documenting everything
-- Ultra Marathon Runner
-- Hyderabad, India
-
----
-
 # Tech Stack
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform)
