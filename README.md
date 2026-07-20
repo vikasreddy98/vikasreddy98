@@ -1,7 +1,5 @@
 <!-- Animated Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A,1E3A8A&height=200&section=header&text=Raghu%20Vikas%20Reddy%20Yadavalli&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cloud%20%E2%80%A2%20DevOps%20Engineer&descAlignY=55&descSize=18"/>
-</p>
+![banner](./banner_rv.svg)
 
 <h1 align="center">Hi there! I'm Raghu</h1>
 
