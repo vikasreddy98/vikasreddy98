@@ -4,7 +4,7 @@
 <h1 align="center">Hi there! I'm Raghu</h1>
 
 <p align="center">
-CLOUD & DEVOPS ENGINEER
+<b>CLOUD & DEVOPS ENGINEER</b>
 <br>
 Building secure cloud infrastructure, Kubernetes platforms and modern CI/CD pipelines.
 </p>
