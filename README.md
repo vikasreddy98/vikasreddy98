@@ -88,6 +88,7 @@ Automated stale Amazon EBS snapshot detection using **AWS Lambda**, **CloudWatch
 Containerized and orchestrated a complete three-tier MERN application using **Docker Compose**.
 
 🔗 https://github.com/vikasreddy98/containerizing-deploying-MERN-app
+
 ---
 
 # Certifications
