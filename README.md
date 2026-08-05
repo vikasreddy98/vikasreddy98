@@ -1,69 +1,93 @@
 <!-- Animated Banner -->
 ![banner](./banner_rv.svg)
 
-<h1 align="center">Hi there! I'm Raghu</h1>
+<h1 align="center">Hi, I'm Raghu!</h1>
+
+<h3 align="center">
+Cloud & DevOps Engineer • AWS Certified Solutions Architect – Associate
+</h3>
 
 <p align="center">
-<b>CLOUD & DEVOPS ENGINEER</b>
-<br>
-Building secure cloud infrastructure, Kubernetes platforms and modern CI/CD pipelines.
+Building scalable cloud infrastructure, Kubernetes platforms, GitOps pipelines and modern observability solutions.
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/raghu-vikas-reddy-y-3b23a41ab/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 
-<a href="https://www.linkedin.com/in/raghu-vikas-reddy-y-3b23a41ab/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+  <a href="mailto:reddy.vikas8987@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
-<a href="mailto:reddy.vikas8987@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://github.com/vikasreddy98">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+  </a>
 </p>
 
 ---
 
+# About Me
+
+I'm a Cloud & DevOps Engineer passionate about designing reliable cloud infrastructure, automating deployments, and building production-ready Kubernetes platforms.
+
+- AWS Certified Solutions Architect – Associate
+- Passionate about Kubernetes, GitOps & Platform Engineering
+- Linux enthusiast
+- Ultra Runner who enjoys solving hard engineering problems
+
+---
+
 # Tech Stack
-![AWS](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=Helm&labelColor=0F1689)
-![GitHub Actions](https://img.shields.io/badge/Github%20Actions-282a2e?style=for-the-badge&logo=githubactions&logoColor=367cfe)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/Argo%20CD-1e0b3e?style=for-the-badge&logo=argo&logoColor=#d16044)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash)
-![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,githubactions,linux,bash,git,github,gitlab,python,prometheus,grafana,ansible" />
+</p>
 
 ---
 
 # Featured Projects
 
-## End-to-End GitOps CI/CD Pipeline on Amazon EKS
+## DevOps Impementation of Open-Telemetry Demo App
 
-![Production-ready GitOps workflow using GitHub Actions, Helm, ArgoCD and Kubernetes.](https://github.com/vikasreddy98/end-to-end-gitops-deployment-amazon-eks)
+Devopsified the Open-Telemetry Demo App using **GitHub Actions**, **Helm**, **ArgoCD**, **Amazon EKS** and **Kubernetes**.
+
+🔗 https://github.com/vikasreddy98/opentelemetry-demo-devops-implementation.git
 
 ---
 
+## End-to-End GitOps CI/CD Pipeline on Amazon EKS
+
+Production-ready GitOps workflow using **GitHub Actions**, **Helm**, **ArgoCD**, **Amazon EKS** and **Kubernetes**.
+
+🔗 https://github.com/vikasreddy98/end-to-end-gitops-deployment-amazon-eks
+
+---
+
+
+
 ## Kubernetes on Amazon EKS using AWS Fargate
 
-![Deploying workloads on serverless Kubernetes infrastructure.](https://github.com/vikasreddy98/2048-on-amazon-eks)
+Deployed containerized applications on serverless Kubernetes infrastructure using **Amazon EKS** and **AWS Fargate**.
+
+🔗 https://github.com/vikasreddy98/2048-on-amazon-eks
 
 ---
 
 ## AWS Cloud Cost Optimization
 
-![Serverless automation for identifying stale EBS snapshots.](https://github.com/vikasreddy98/AWS-Cloud-Cost-Optimization)
+Automated stale Amazon EBS snapshot detection using **AWS Lambda**, **CloudWatch**, and **Boto3** to improve cloud cost efficiency.
+
+🔗 https://github.com/vikasreddy98/AWS-Cloud-Cost-Optimization
 
 ---
 
 ## Containerized MERN Stack
 
-![Three-tier MERN deployment using Docker Compose.](https://github.com/vikasreddy98/containerizing-deploying-MERN-app)
+Containerized and orchestrated a complete three-tier MERN application using **Docker Compose**.
 
+🔗 https://github.com/vikasreddy98/containerizing-deploying-MERN-app
 ---
 
 # Certifications
