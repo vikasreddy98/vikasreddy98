@@ -45,6 +45,7 @@ I'm a Cloud & DevOps Engineer passionate about designing reliable cloud infrastr
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,githubactions,linux,bash,git,github,gitlab,python,prometheus,grafana,ansible" />
 </p>
 
+
 ---
 
 # Featured Projects
@@ -99,16 +100,19 @@ IBM DevOps and Software Engineering Professional Certificate
 
 Post Graduate Program in Cloud Computing (Top 3 Performer)
 
+
+
 ---
 
-# GitHub Analytics
 
-<p align="center">
+# GitHub Stats
 
+<p align="center"
+  
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/vikasreddy98?cardType=github&theme=dark&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+  
+  </p>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=vikasreddy98&theme=github-dark&hide_border=true"/>
-
-</p>
 
 ---
 
