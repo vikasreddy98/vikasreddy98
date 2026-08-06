@@ -52,7 +52,7 @@ I'm a Cloud & DevOps Engineer passionate about designing reliable cloud infrastr
 
 ## DevOps Impementation of Open-Telemetry Demo App
 
-Devopsified the Open-Telemetry Demo App using **GitHub Actions**, **Helm**, **ArgoCD**, **Amazon EKS** and **Kubernetes**.
+Devopsified the Open-Telemetry Demo App using **Terraform**, **GitHub Actions**, **Helm**, **ArgoCD**, **Amazon EKS** and **Kubernetes**.
 
 🔗 https://github.com/vikasreddy98/opentelemetry-demo-devops-implementation.git
 
