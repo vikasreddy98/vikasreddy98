@@ -4,7 +4,7 @@
 <h1 align="center">Hi, I'm Raghu!</h1>
 
 <h3 align="center">
-Cloud & DevOps Engineer
+Cloud | DevOps | SRE
 </h3>
 
 <p align="center">
