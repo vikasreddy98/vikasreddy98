@@ -2,9 +2,9 @@
 ![banner](./banner_v2.png)
 
 
-<p align="center">
-I build reliable cloud infrastructure, Kubernetes platforms, GitOps pipelines, and observability solutions — and I like making infrastructure boring in the best way: automated, repeatable, and safe to change.
-</p>
+<h4 align="center">
+I build reliable cloud infrastructure, Kubernetes platforms, GitOps pipelines, and observability solutions, and I like making infrastructure boring in the best way: automated, repeatable, and safe to change.
+</h4>
 
 ---
 
