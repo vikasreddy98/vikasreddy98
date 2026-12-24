@@ -1,11 +1,6 @@
 <!-- Animated Banner -->
 ![banner](./banner_v2.png)
 
-<h1 align="center" style="color:#B7E36B"> Hey, Raghu Vikas Reddy Here! </h1>
-
-<h3 align="center" style="color:#B7E36B">
-Cloud · DevOps
-</h3>
 
 <p align="center">
 I build reliable cloud infrastructure, Kubernetes platforms, GitOps pipelines, and observability solutions — and I like making infrastructure boring in the best way: automated, repeatable, and safe to change.
